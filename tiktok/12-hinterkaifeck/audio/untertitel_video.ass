@@ -1,0 +1,232 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter ExtraBold,94,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,8,4,2,80,80,610,1
+Style: Hook,Inter ExtraBold,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,22,0,8,80,80,360,1
+Style: Akte,Inter ExtraBold,40,&H00FFFFFF,&H00FFFFFF,&H002020C8,&H002020C8,-1,0,0,0,100,100,6,0,3,10,0,8,80,80,296,1
+Style: Gelb,Inter ExtraBold,94,&H0034D4FF,&H0034D4FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,8,4,2,80,80,610,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:03.80,Akte,,0,0,0,,{\fad(0,300)}AKTE 12
+Dialogue: 1,0:00:00.00,0:00:03.80,Hook,,0,0,0,,{\fad(0,300)\fscx112\fscy112\t(0,160,\fscx100\fscy100)}DER MÖRDER BLIEB TAGELANG AUF DEM HOF
+Dialogue: 2,0:01:27.01,0:01:29.61,Akte,,0,0,0,,{\fad(200,0)}VERBORGENE AKTEN
+Dialogue: 1,0:01:27.01,0:01:29.61,Hook,,0,0,0,,{\fad(200,0)\fscx90\fscy90\t(0,200,\fscx100\fscy100)}FOLGE FÜR DIE NÄCHSTE AKTE
+Dialogue: 0,0:00:00.00,0:00:00.21,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}EIN{\c&HFFFFFF&} EINSAMER BAUERNHOF
+Dialogue: 0,0:00:00.21,0:00:00.72,Sub,,0,0,0,,EIN {\c&H0034D4FF&}EINSAMER{\c&HFFFFFF&} BAUERNHOF
+Dialogue: 0,0:00:00.72,0:00:01.26,Sub,,0,0,0,,EIN EINSAMER {\c&H0034D4FF&}BAUERNHOF{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.26,0:00:01.45,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}IN{\c&HFFFFFF&} OBERBAYERN,
+Dialogue: 0,0:00:01.45,0:00:02.26,Sub,,0,0,0,,IN {\c&H0034D4FF&}OBERBAYERN,{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.42,0:00:02.85,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}MÄRZ{\c&HFFFFFF&} 1922.
+Dialogue: 0,0:00:02.85,0:00:04.15,Sub,,0,0,0,,MÄRZ {\c&H0034D4FF&}1922.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.83,0:00:05.06,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DER{\c&HFFFFFF&} BAUER ENTDECKT
+Dialogue: 0,0:00:05.06,0:00:05.36,Sub,,0,0,0,,DER {\c&H0034D4FF&}BAUER{\c&HFFFFFF&} ENTDECKT
+Dialogue: 0,0:00:05.36,0:00:05.74,Sub,,0,0,0,,DER BAUER {\c&H0034D4FF&}ENTDECKT{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.74,0:00:06.30,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}FUSSSPUREN{\c&HFFFFFF&} IM SCHNEE.
+Dialogue: 0,0:00:06.30,0:00:06.47,Sub,,0,0,0,,FUSSSPUREN {\c&H0034D4FF&}IM{\c&HFFFFFF&} SCHNEE.
+Dialogue: 0,0:00:06.47,0:00:06.98,Sub,,0,0,0,,FUSSSPUREN IM {\c&H0034D4FF&}SCHNEE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.25,0:00:07.36,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}SIE{\c&HFFFFFF&} FÜHREN VOM
+Dialogue: 0,0:00:07.36,0:00:07.60,Sub,,0,0,0,,SIE {\c&H0034D4FF&}FÜHREN{\c&HFFFFFF&} VOM
+Dialogue: 0,0:00:07.60,0:00:07.85,Sub,,0,0,0,,SIE FÜHREN {\c&H0034D4FF&}VOM{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.85,0:00:08.15,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}WALD{\c&HFFFFFF&} ZUM HOF.
+Dialogue: 0,0:00:08.15,0:00:08.43,Sub,,0,0,0,,WALD {\c&H0034D4FF&}ZUM{\c&HFFFFFF&} HOF.
+Dialogue: 0,0:00:08.43,0:00:08.89,Sub,,0,0,0,,WALD ZUM {\c&H0034D4FF&}HOF.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.74,0:00:09.96,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ABER{\c&HFFFFFF&} {\c&H3C3CFF&}KEINE{\c&HFFFFFF&} FÜHRT
+Dialogue: 0,0:00:09.96,0:00:10.38,Sub,,0,0,0,,ABER {\c&H3C3CFF&}KEINE{\c&HFFFFFF&} FÜHRT
+Dialogue: 0,0:00:10.38,0:00:10.64,Sub,,0,0,0,,ABER {\c&H3C3CFF&}KEINE{\c&HFFFFFF&} {\c&H0034D4FF&}FÜHRT{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.64,0:00:11.13,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ZURÜCK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.83,0:00:11.94,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DER{\c&HFFFFFF&} HOF HEISST
+Dialogue: 0,0:00:11.94,0:00:12.21,Sub,,0,0,0,,DER {\c&H0034D4FF&}HOF{\c&HFFFFFF&} HEISST
+Dialogue: 0,0:00:12.21,0:00:12.47,Sub,,0,0,0,,DER HOF {\c&H0034D4FF&}HEISST{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.47,0:00:13.96,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}HINTERKAIFECK.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.96,0:00:14.13,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DORT{\c&HFFFFFF&} LEBEN SECHS
+Dialogue: 0,0:00:14.13,0:00:14.40,Sub,,0,0,0,,DORT {\c&H0034D4FF&}LEBEN{\c&HFFFFFF&} SECHS
+Dialogue: 0,0:00:14.40,0:00:14.64,Sub,,0,0,0,,DORT LEBEN {\c&H0034D4FF&}SECHS{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.64,0:00:15.15,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}MENSCHEN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.60,0:00:15.92,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ANDREAS{\c&HFFFFFF&} GRUBER,
+Dialogue: 0,0:00:15.92,0:00:16.51,Sub,,0,0,0,,ANDREAS {\c&H0034D4FF&}GRUBER,{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.75,0:00:16.96,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}SEINE{\c&HFFFFFF&} FRAU,
+Dialogue: 0,0:00:16.96,0:00:17.43,Sub,,0,0,0,,SEINE {\c&H0034D4FF&}FRAU,{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.72,0:00:17.85,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}SEINE{\c&HFFFFFF&} TOCHTER,
+Dialogue: 0,0:00:17.85,0:00:18.40,Sub,,0,0,0,,SEINE {\c&H0034D4FF&}TOCHTER,{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.68,0:00:18.81,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}IHRE{\c&HFFFFFF&} ZWEI KLEINEN
+Dialogue: 0,0:00:18.81,0:00:19.08,Sub,,0,0,0,,IHRE {\c&H0034D4FF&}ZWEI{\c&HFFFFFF&} KLEINEN
+Dialogue: 0,0:00:19.08,0:00:19.34,Sub,,0,0,0,,IHRE ZWEI {\c&H0034D4FF&}KLEINEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.34,0:00:19.85,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}KINDER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.17,0:00:20.49,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}UND{\c&HFFFFFF&} EINE NEUE
+Dialogue: 0,0:00:20.49,0:00:20.77,Sub,,0,0,0,,UND {\c&H0034D4FF&}EINE{\c&HFFFFFF&} NEUE
+Dialogue: 0,0:00:20.77,0:00:20.96,Sub,,0,0,0,,UND EINE {\c&H0034D4FF&}NEUE{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.96,0:00:21.70,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}MAGD,{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.70,0:00:21.77,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DIE{\c&HFFFFFF&} ERST AM
+Dialogue: 0,0:00:21.77,0:00:22.00,Sub,,0,0,0,,DIE {\c&H0034D4FF&}ERST{\c&HFFFFFF&} AM
+Dialogue: 0,0:00:22.00,0:00:22.17,Sub,,0,0,0,,DIE ERST {\c&H0034D4FF&}AM{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.17,0:00:22.38,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}TAG{\c&HFFFFFF&} DER TAT
+Dialogue: 0,0:00:22.38,0:00:22.57,Sub,,0,0,0,,TAG {\c&H0034D4FF&}DER{\c&HFFFFFF&} TAT
+Dialogue: 0,0:00:22.57,0:00:22.79,Sub,,0,0,0,,TAG DER {\c&H0034D4FF&}TAT{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.79,0:00:23.43,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ANKOMMT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.92,0:00:24.06,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}IN{\c&HFFFFFF&} DEN TAGEN
+Dialogue: 0,0:00:24.06,0:00:24.15,Sub,,0,0,0,,IN {\c&H0034D4FF&}DEN{\c&HFFFFFF&} TAGEN
+Dialogue: 0,0:00:24.15,0:00:24.45,Sub,,0,0,0,,IN DEN {\c&H0034D4FF&}TAGEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.45,0:00:24.91,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DAVOR{\c&HFFFFFF&} PASSIEREN SELTSAME
+Dialogue: 0,0:00:24.91,0:00:25.47,Sub,,0,0,0,,DAVOR {\c&H0034D4FF&}PASSIEREN{\c&HFFFFFF&} SELTSAME
+Dialogue: 0,0:00:25.47,0:00:26.09,Sub,,0,0,0,,DAVOR PASSIEREN {\c&H0034D4FF&}SELTSAME{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.09,0:00:26.36,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DINGE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.36,0:00:26.64,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}EIN{\c&HFFFFFF&} HAUSSCHLÜSSEL VERSCHWINDET.
+Dialogue: 0,0:00:26.64,0:00:27.81,Sub,,0,0,0,,EIN {\c&H0034D4FF&}HAUSSCHLÜSSEL{\c&HFFFFFF&} VERSCHWINDET.
+Dialogue: 0,0:00:27.81,0:00:28.55,Sub,,0,0,0,,EIN HAUSSCHLÜSSEL {\c&H0034D4FF&}VERSCHWINDET.{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.92,0:00:29.08,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}AUF{\c&HFFFFFF&} DEM DACHBODEN
+Dialogue: 0,0:00:29.08,0:00:29.21,Sub,,0,0,0,,AUF {\c&H0034D4FF&}DEM{\c&HFFFFFF&} DACHBODEN
+Dialogue: 0,0:00:29.21,0:00:29.77,Sub,,0,0,0,,AUF DEM {\c&H0034D4FF&}DACHBODEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.77,0:00:29.96,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}HÖRT{\c&HFFFFFF&} DER BAUER
+Dialogue: 0,0:00:29.96,0:00:30.11,Sub,,0,0,0,,HÖRT {\c&H0034D4FF&}DER{\c&HFFFFFF&} BAUER
+Dialogue: 0,0:00:30.11,0:00:30.32,Sub,,0,0,0,,HÖRT DER {\c&H0034D4FF&}BAUER{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.32,0:00:30.85,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}SCHRITTE.{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.30,0:00:31.47,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}UND{\c&HFFFFFF&} PLÖTZLICH LIEGT
+Dialogue: 0,0:00:31.47,0:00:31.91,Sub,,0,0,0,,UND {\c&H0034D4FF&}PLÖTZLICH{\c&HFFFFFF&} LIEGT
+Dialogue: 0,0:00:31.91,0:00:32.19,Sub,,0,0,0,,UND PLÖTZLICH {\c&H0034D4FF&}LIEGT{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.19,0:00:32.40,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}EINE{\c&HFFFFFF&} MÜNCHNER ZEITUNG
+Dialogue: 0,0:00:32.40,0:00:32.79,Sub,,0,0,0,,EINE {\c&H0034D4FF&}MÜNCHNER{\c&HFFFFFF&} ZEITUNG
+Dialogue: 0,0:00:32.79,0:00:33.21,Sub,,0,0,0,,EINE MÜNCHNER {\c&H0034D4FF&}ZEITUNG{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.21,0:00:33.36,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}AUF{\c&HFFFFFF&} DEM HOF,
+Dialogue: 0,0:00:33.36,0:00:33.49,Sub,,0,0,0,,AUF {\c&H0034D4FF&}DEM{\c&HFFFFFF&} HOF,
+Dialogue: 0,0:00:33.49,0:00:33.89,Sub,,0,0,0,,AUF DEM {\c&H0034D4FF&}HOF,{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.02,0:00:34.15,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DIE{\c&HFFFFFF&} {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} GEKAUFT
+Dialogue: 0,0:00:34.15,0:00:34.47,Sub,,0,0,0,,DIE {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} GEKAUFT
+Dialogue: 0,0:00:34.47,0:00:34.92,Sub,,0,0,0,,DIE {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} {\c&H0034D4FF&}GEKAUFT{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.92,0:00:35.34,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}HAT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.91,0:00:36.23,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}GRUBER{\c&HFFFFFF&} ERZÄHLT DEN
+Dialogue: 0,0:00:36.23,0:00:36.53,Sub,,0,0,0,,GRUBER {\c&H0034D4FF&}ERZÄHLT{\c&HFFFFFF&} DEN
+Dialogue: 0,0:00:36.53,0:00:36.74,Sub,,0,0,0,,GRUBER ERZÄHLT {\c&H0034D4FF&}DEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.74,0:00:37.04,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}NACHBARN{\c&HFFFFFF&} DAVON.
+Dialogue: 0,0:00:37.04,0:00:37.45,Sub,,0,0,0,,NACHBARN {\c&H0034D4FF&}DAVON.{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.85,0:00:38.09,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}HILFE{\c&HFFFFFF&} WILL ER
+Dialogue: 0,0:00:38.09,0:00:38.43,Sub,,0,0,0,,HILFE {\c&H0034D4FF&}WILL{\c&HFFFFFF&} ER
+Dialogue: 0,0:00:38.43,0:00:38.55,Sub,,0,0,0,,HILFE WILL {\c&H0034D4FF&}ER{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.55,0:00:38.90,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}NICHT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.25,0:00:39.38,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}IN{\c&HFFFFFF&} DER NACHT
+Dialogue: 0,0:00:39.38,0:00:39.49,Sub,,0,0,0,,IN {\c&H0034D4FF&}DER{\c&HFFFFFF&} NACHT
+Dialogue: 0,0:00:39.49,0:00:39.70,Sub,,0,0,0,,IN DER {\c&H0034D4FF&}NACHT{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.70,0:00:39.91,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ZUM{\c&HFFFFFF&} 1. APRIL
+Dialogue: 0,0:00:39.91,0:00:40.30,Sub,,0,0,0,,ZUM {\c&H0034D4FF&}1.{\c&HFFFFFF&} APRIL
+Dialogue: 0,0:00:40.30,0:00:40.51,Sub,,0,0,0,,ZUM 1. {\c&H0034D4FF&}APRIL{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.51,0:00:41.72,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}1922{\c&HFFFFFF&} WERDEN ALLE
+Dialogue: 0,0:00:41.72,0:00:42.25,Sub,,0,0,0,,1922 {\c&H0034D4FF&}WERDEN{\c&HFFFFFF&} ALLE
+Dialogue: 0,0:00:42.25,0:00:42.62,Sub,,0,0,0,,1922 WERDEN {\c&H0034D4FF&}ALLE{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.62,0:00:42.85,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}SECHS{\c&HFFFFFF&} BEWOHNER GETÖTET.
+Dialogue: 0,0:00:42.85,0:00:43.30,Sub,,0,0,0,,SECHS {\c&H0034D4FF&}BEWOHNER{\c&HFFFFFF&} GETÖTET.
+Dialogue: 0,0:00:43.30,0:00:44.02,Sub,,0,0,0,,SECHS BEWOHNER {\c&H0034D4FF&}GETÖTET.{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.34,0:00:44.47,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DOCH{\c&HFFFFFF&} DAS WIRKLICH
+Dialogue: 0,0:00:44.47,0:00:44.70,Sub,,0,0,0,,DOCH {\c&H0034D4FF&}DAS{\c&HFFFFFF&} WIRKLICH
+Dialogue: 0,0:00:44.70,0:00:45.08,Sub,,0,0,0,,DOCH DAS {\c&H0034D4FF&}WIRKLICH{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.08,0:00:45.74,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}UNHEIMLICHE{\c&HFFFFFF&} KOMMT DANACH.
+Dialogue: 0,0:00:45.74,0:00:46.02,Sub,,0,0,0,,UNHEIMLICHE {\c&H0034D4FF&}KOMMT{\c&HFFFFFF&} DANACH.
+Dialogue: 0,0:00:46.02,0:00:46.49,Sub,,0,0,0,,UNHEIMLICHE KOMMT {\c&H0034D4FF&}DANACH.{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.98,0:00:47.09,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}IN{\c&HFFFFFF&} DEN FOLGENDEN
+Dialogue: 0,0:00:47.09,0:00:47.19,Sub,,0,0,0,,IN {\c&H0034D4FF&}DEN{\c&HFFFFFF&} FOLGENDEN
+Dialogue: 0,0:00:47.19,0:00:47.60,Sub,,0,0,0,,IN DEN {\c&H0034D4FF&}FOLGENDEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.60,0:00:47.94,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}TAGEN{\c&HFFFFFF&} STEIGT RAUCH
+Dialogue: 0,0:00:47.94,0:00:48.26,Sub,,0,0,0,,TAGEN {\c&H0034D4FF&}STEIGT{\c&HFFFFFF&} RAUCH
+Dialogue: 0,0:00:48.26,0:00:48.60,Sub,,0,0,0,,TAGEN STEIGT {\c&H0034D4FF&}RAUCH{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.60,0:00:48.75,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}AUS{\c&HFFFFFF&} DEM KAMIN.
+Dialogue: 0,0:00:48.75,0:00:48.91,Sub,,0,0,0,,AUS {\c&H0034D4FF&}DEM{\c&HFFFFFF&} KAMIN.
+Dialogue: 0,0:00:48.91,0:00:49.34,Sub,,0,0,0,,AUS DEM {\c&H0034D4FF&}KAMIN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.62,0:00:49.77,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DAS{\c&HFFFFFF&} VIEH WIRD
+Dialogue: 0,0:00:49.77,0:00:50.04,Sub,,0,0,0,,DAS {\c&H0034D4FF&}VIEH{\c&HFFFFFF&} WIRD
+Dialogue: 0,0:00:50.04,0:00:50.13,Sub,,0,0,0,,DAS VIEH {\c&H0034D4FF&}WIRD{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.13,0:00:50.83,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}GEFÜTTERT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.02,0:00:51.26,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}JEMAND{\c&HFFFFFF&} ISST AUS
+Dialogue: 0,0:00:51.26,0:00:51.55,Sub,,0,0,0,,JEMAND {\c&H0034D4FF&}ISST{\c&HFFFFFF&} AUS
+Dialogue: 0,0:00:51.55,0:00:51.75,Sub,,0,0,0,,JEMAND ISST {\c&H0034D4FF&}AUS{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.75,0:00:51.91,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DER{\c&HFFFFFF&} SPEISEKAMMER.
+Dialogue: 0,0:00:51.91,0:00:52.58,Sub,,0,0,0,,DER {\c&H0034D4FF&}SPEISEKAMMER.{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.58,0:00:53.19,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DER{\c&HFFFFFF&} TÄTER BLEIBT.
+Dialogue: 0,0:00:53.19,0:00:53.55,Sub,,0,0,0,,DER {\c&H0034D4FF&}TÄTER{\c&HFFFFFF&} BLEIBT.
+Dialogue: 0,0:00:53.55,0:00:54.00,Sub,,0,0,0,,DER TÄTER {\c&H0034D4FF&}BLEIBT.{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.34,0:00:55.04,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}TAGELANG.{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.26,0:00:55.60,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}MITTEN{\c&HFFFFFF&} UNTER DEN
+Dialogue: 0,0:00:55.60,0:00:55.92,Sub,,0,0,0,,MITTEN {\c&H0034D4FF&}UNTER{\c&HFFFFFF&} DEN
+Dialogue: 0,0:00:55.92,0:00:56.11,Sub,,0,0,0,,MITTEN UNTER {\c&H0034D4FF&}DEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.11,0:00:56.73,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}TOTEN.{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.06,0:00:57.21,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ERST{\c&HFFFFFF&} NACH VIER
+Dialogue: 0,0:00:57.21,0:00:57.42,Sub,,0,0,0,,ERST {\c&H0034D4FF&}NACH{\c&HFFFFFF&} VIER
+Dialogue: 0,0:00:57.42,0:00:57.74,Sub,,0,0,0,,ERST NACH {\c&H0034D4FF&}VIER{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.74,0:00:58.13,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}TAGEN{\c&HFFFFFF&} FÄLLT DEN
+Dialogue: 0,0:00:58.13,0:00:58.38,Sub,,0,0,0,,TAGEN {\c&H0034D4FF&}FÄLLT{\c&HFFFFFF&} DEN
+Dialogue: 0,0:00:58.38,0:00:58.58,Sub,,0,0,0,,TAGEN FÄLLT {\c&H0034D4FF&}DEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.58,0:00:58.91,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}NACHBARN{\c&HFFFFFF&} AUF,
+Dialogue: 0,0:00:58.91,0:00:59.34,Sub,,0,0,0,,NACHBARN {\c&H0034D4FF&}AUF,{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.36,0:00:59.45,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DASS{\c&HFFFFFF&} {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} MEHR
+Dialogue: 0,0:00:59.45,0:00:59.79,Sub,,0,0,0,,DASS {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} MEHR
+Dialogue: 0,0:00:59.79,0:01:00.04,Sub,,0,0,0,,DASS {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} {\c&H0034D4FF&}MEHR{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.04,0:01:00.30,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}GESEHEN{\c&HFFFFFF&} WURDE.
+Dialogue: 0,0:01:00.30,0:01:00.83,Sub,,0,0,0,,GESEHEN {\c&H0034D4FF&}WURDE.{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.34,0:01:01.43,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}SIE{\c&HFFFFFF&} FINDEN DIE
+Dialogue: 0,0:01:01.43,0:01:01.70,Sub,,0,0,0,,SIE {\c&H0034D4FF&}FINDEN{\c&HFFFFFF&} DIE
+Dialogue: 0,0:01:01.70,0:01:01.87,Sub,,0,0,0,,SIE FINDEN {\c&H0034D4FF&}DIE{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.87,0:01:02.34,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}LEICHEN.{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.79,0:01:02.94,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ÜBER{\c&HFFFFFF&} HUNDERT VERDÄCHTIGE
+Dialogue: 0,0:01:02.94,0:01:03.30,Sub,,0,0,0,,ÜBER {\c&H0034D4FF&}HUNDERT{\c&HFFFFFF&} VERDÄCHTIGE
+Dialogue: 0,0:01:03.30,0:01:03.89,Sub,,0,0,0,,ÜBER HUNDERT {\c&H0034D4FF&}VERDÄCHTIGE{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.89,0:01:04.09,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}WERDEN{\c&HFFFFFF&} BEFRAGT.
+Dialogue: 0,0:01:04.09,0:01:04.68,Sub,,0,0,0,,WERDEN {\c&H0034D4FF&}BEFRAGT.{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.96,0:01:05.64,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}NACHBARN,{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.68,0:01:06.51,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}LANDSTREICHER,{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.55,0:01:07.11,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}VERWANDTE.{\c&HFFFFFF&}
+Dialogue: 0,0:01:07.55,0:01:08.19,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}VERURTEILT{\c&HFFFFFF&} WIRD {\c&H3C3CFF&}NIEMAND.{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.19,0:01:08.49,Sub,,0,0,0,,VERURTEILT {\c&H0034D4FF&}WIRD{\c&HFFFFFF&} {\c&H3C3CFF&}NIEMAND.{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.49,0:01:08.92,Sub,,0,0,0,,VERURTEILT WIRD {\c&H3C3CFF&}NIEMAND.{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.47,0:01:10.11,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}2007{\c&HFFFFFF&} ROLLEN POLIZEISCHÜLER
+Dialogue: 0,0:01:10.11,0:01:10.62,Sub,,0,0,0,,2007 {\c&H0034D4FF&}ROLLEN{\c&HFFFFFF&} POLIZEISCHÜLER
+Dialogue: 0,0:01:10.62,0:01:11.36,Sub,,0,0,0,,2007 ROLLEN {\c&H0034D4FF&}POLIZEISCHÜLER{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.36,0:01:11.55,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DEN{\c&HFFFFFF&} FALL NOCH
+Dialogue: 0,0:01:11.55,0:01:11.75,Sub,,0,0,0,,DEN {\c&H0034D4FF&}FALL{\c&HFFFFFF&} NOCH
+Dialogue: 0,0:01:11.75,0:01:11.89,Sub,,0,0,0,,DEN FALL {\c&H0034D4FF&}NOCH{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.89,0:01:12.23,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}EINMAL{\c&HFFFFFF&} AUF.
+Dialogue: 0,0:01:12.23,0:01:12.66,Sub,,0,0,0,,EINMAL {\c&H0034D4FF&}AUF.{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.08,0:01:13.19,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}SIE{\c&HFFFFFF&} HABEN EINEN
+Dialogue: 0,0:01:13.19,0:01:13.38,Sub,,0,0,0,,SIE {\c&H0034D4FF&}HABEN{\c&HFFFFFF&} EINEN
+Dialogue: 0,0:01:13.38,0:01:13.57,Sub,,0,0,0,,SIE HABEN {\c&H0034D4FF&}EINEN{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.57,0:01:14.11,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}VERDACHT.{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.51,0:01:14.64,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DOCH{\c&HFFFFFF&} DEN NAMEN
+Dialogue: 0,0:01:14.64,0:01:14.83,Sub,,0,0,0,,DOCH {\c&H0034D4FF&}DEN{\c&HFFFFFF&} NAMEN
+Dialogue: 0,0:01:14.83,0:01:15.08,Sub,,0,0,0,,DOCH DEN {\c&H0034D4FF&}NAMEN{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.08,0:01:15.75,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}VERÖFFENTLICHEN{\c&HFFFFFF&} SIE
+Dialogue: 0,0:01:15.75,0:01:15.85,Sub,,0,0,0,,VERÖFFENTLICHEN {\c&H0034D4FF&}SIE{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.85,0:01:16.20,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}NICHT.{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.47,0:01:16.58,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}AUS{\c&HFFFFFF&} RÜCKSICHT AUF
+Dialogue: 0,0:01:16.58,0:01:17.04,Sub,,0,0,0,,AUS {\c&H0034D4FF&}RÜCKSICHT{\c&HFFFFFF&} AUF
+Dialogue: 0,0:01:17.04,0:01:17.19,Sub,,0,0,0,,AUS RÜCKSICHT {\c&H0034D4FF&}AUF{\c&HFFFFFF&}
+Dialogue: 0,0:01:17.19,0:01:17.32,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DIE{\c&HFFFFFF&} NACHFAHREN.
+Dialogue: 0,0:01:17.32,0:01:17.94,Sub,,0,0,0,,DIE {\c&H0034D4FF&}NACHFAHREN.{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.26,0:01:18.43,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DER{\c&HFFFFFF&} HOF WURDE
+Dialogue: 0,0:01:18.43,0:01:18.64,Sub,,0,0,0,,DER {\c&H0034D4FF&}HOF{\c&HFFFFFF&} WURDE
+Dialogue: 0,0:01:18.64,0:01:18.83,Sub,,0,0,0,,DER HOF {\c&H0034D4FF&}WURDE{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.83,0:01:19.40,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ABGERISSEN.{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.40,0:01:20.19,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}HEUTE{\c&HFFFFFF&} ERINNERT NUR
+Dialogue: 0,0:01:20.19,0:01:20.81,Sub,,0,0,0,,HEUTE {\c&H0034D4FF&}ERINNERT{\c&HFFFFFF&} NUR
+Dialogue: 0,0:01:20.81,0:01:20.94,Sub,,0,0,0,,HEUTE ERINNERT {\c&H0034D4FF&}NUR{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.94,0:01:21.09,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}NOCH{\c&HFFFFFF&} EIN MARTERL
+Dialogue: 0,0:01:21.09,0:01:21.25,Sub,,0,0,0,,NOCH {\c&H0034D4FF&}EIN{\c&HFFFFFF&} MARTERL
+Dialogue: 0,0:01:21.25,0:01:21.70,Sub,,0,0,0,,NOCH EIN {\c&H0034D4FF&}MARTERL{\c&HFFFFFF&}
+Dialogue: 0,0:01:21.70,0:01:21.79,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}AM{\c&HFFFFFF&} FELDRAND AN
+Dialogue: 0,0:01:21.79,0:01:22.25,Sub,,0,0,0,,AM {\c&H0034D4FF&}FELDRAND{\c&HFFFFFF&} AN
+Dialogue: 0,0:01:22.25,0:01:22.42,Sub,,0,0,0,,AM FELDRAND {\c&H0034D4FF&}AN{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.42,0:01:22.53,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}DIE{\c&HFFFFFF&} NACHT.
+Dialogue: 0,0:01:22.53,0:01:22.90,Sub,,0,0,0,,DIE {\c&H0034D4FF&}NACHT.{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.38,0:01:23.55,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}WAS{\c&HFFFFFF&} GLAUBST DU
+Dialogue: 0,0:01:23.55,0:01:23.89,Sub,,0,0,0,,WAS {\c&H0034D4FF&}GLAUBST{\c&HFFFFFF&} DU
+Dialogue: 0,0:01:23.89,0:01:24.19,Sub,,0,0,0,,WAS GLAUBST {\c&H0034D4FF&}DU{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.58,0:01:24.81,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}WER{\c&HFFFFFF&} HAT AUF
+Dialogue: 0,0:01:24.81,0:01:25.00,Sub,,0,0,0,,WER {\c&H0034D4FF&}HAT{\c&HFFFFFF&} AUF
+Dialogue: 0,0:01:25.00,0:01:25.11,Sub,,0,0,0,,WER HAT {\c&H0034D4FF&}AUF{\c&HFFFFFF&}
+Dialogue: 0,0:01:25.11,0:01:25.70,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}HINTERKAIFECK{\c&HFFFFFF&} GELEBT,
+Dialogue: 0,0:01:25.70,0:01:26.40,Sub,,0,0,0,,HINTERKAIFECK {\c&H0034D4FF&}GELEBT,{\c&HFFFFFF&}
+Dialogue: 0,0:01:26.43,0:01:26.55,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}ALS{\c&HFFFFFF&} {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} MEHR
+Dialogue: 0,0:01:26.55,0:01:26.89,Sub,,0,0,0,,ALS {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} MEHR
+Dialogue: 0,0:01:26.89,0:01:27.13,Sub,,0,0,0,,ALS {\c&H3C3CFF&}NIEMAND{\c&HFFFFFF&} {\c&H0034D4FF&}MEHR{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.13,0:01:27.68,Sub,,0,0,0,,{\fscx80\fscy80\t(0,100,\fscx100\fscy100)}{\c&H0034D4FF&}LEBTE?{\c&HFFFFFF&}

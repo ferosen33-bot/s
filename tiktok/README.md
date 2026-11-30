@@ -16,12 +16,12 @@ Sprache Deutsch · Ziel: Creator Rewards (Videos über 1 Minute) · 1 Video pro 
 | 9 | Wow!-Signal | fertig: `09-wow-signal/wow_signal_tiktok.mp4` |
 | 10 | Antikythera-Mechanismus | fertig: `10-antikythera/antikythera_tiktok.mp4` |
 | 11 | Rattenfänger von Hameln | fertig |
-| 12 | Hinterkaifeck | Skript fertig |
+| 12 | Hinterkaifeck | fertig |
 | 13 | Phantom von Heilbronn | fertig |
 | 14 | Flannan Isles | fertig |
 | 15 | Somerton-Mann | fertig |
 | 16 | Kryptos | Skript fertig |
-| 17 | Göbekli Tepe | Skript fertig |
+| 17 | Göbekli Tepe | fertig |
 | 18 | Himmelsscheibe von Nebra | Skript fertig |
 
 ## Ablauf pro Folge
