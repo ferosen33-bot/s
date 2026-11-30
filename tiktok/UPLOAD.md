@@ -31,6 +31,8 @@ Alles, was du zum Posten brauchst: Reihenfolge, Datei, Caption zum Kopieren und 
 | 13 | Fr 04.12. | Akte 13 – Phantom von Heilbronn |
 | 14 | Sa 05.12. | Akte 14 – Flannan Isles |
 | 15 | So 06.12. | Akte 15 – Somerton-Mann |
+| 16 | Mo 07.12. | Akte 16 – Kryptos |
+| 17 | Di 08.12. | Akte 17 – Göbekli Tepe |
 
 Ab Akte 04 entspricht die Aktennummer im Video der Posting-Reihenfolge. Die ersten beiden Posts tragen Akte 02 und 01 (so sind sie online). Die Ordnernamen haben eine andere Nummerierung, das ist egal.
 
@@ -214,6 +216,30 @@ Australien, 1948: Ein Toter ohne Namen, alle Etiketten herausgeschnitten. In ein
 Anpinnen:
 ```
 Spion, Liebesdrama oder etwas ganz anderes? 🕵️ Und was bedeutet der Code? Schreib deine Theorie!
+```
+
+### Tag 16 – Kryptos
+Datei: `16-kryptos/kryptos_tiktok.mp4` · Story: `16-kryptos/story/akte16_story.mp4`
+```
+Seit 1990 steht vor der CIA-Zentrale eine Skulptur mit einer geheimen Botschaft. Der letzte Teil ist bis heute offiziell ungelöst, doch die Lösung wurde 2025 für fast 1 Million Dollar versteigert. 🔐 Was steht drin? 👇
+
+#kryptos #cia #code #rätsel #mystery #ungelöst #geheimdienst #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+97 Buchstaben, die Geheimdienste seit über 30 Jahren nicht knacken. 🔐 Würdest du es versuchen?
+```
+
+### Tag 17 – Göbekli Tepe
+Datei: `17-goebekli-tepe/goebekli_tiktok.mp4` · Story: `17-goebekli-tepe/story/akte17_story.mp4`
+```
+11.600 Jahre alt, älter als Pyramiden, Schrift und Landwirtschaft. Göbekli Tepe stellt unsere Geschichte auf den Kopf. 🗿 Wer hat das gebaut? 👇
+
+#göbeklitepe #antike #archäologie #mystery #geschichte #türkei #steinzeit #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+Jäger und Sammler bauen einen Tempel aus Tonnen-Steinen. 🗿 Wie haben sie das geschafft?
 ```
 
 ---

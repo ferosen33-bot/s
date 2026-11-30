@@ -1,0 +1,25 @@
+{
+  "skript": "skript.md", "audio": "audio/take1.mp3", "woerter": "audio/take1_words.json",
+  "hook": "Dieser Tempel ist älter als die Zivilisation",
+  "akte": "17",
+  "ausgabe": "goebekli_tiktok.mp4",
+  "szenen": [
+    {"ab": "In der Türkei",          "bild": "bilder/01_huegel_2.png",       "von": [0.50, 0.45, 1.00], "nach": [0.50, 0.40, 1.30]},
+    {"ab": "Bis Archäologen",        "bild": "bilder/02_grabung_2.png",      "von": [0.50, 0.55, 1.00], "nach": [0.45, 0.60, 1.30]},
+    {"ab": "Unter der Erde",         "bild": "bilder/03_saeulen_2.png",      "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.30]},
+    {"ab": "In die Steine",          "bild": "bilder/04_tiere_2.png",        "von": [0.50, 0.40, 1.00], "nach": [0.50, 0.35, 1.30]},
+    {"ab": "Schlangen.",             "bild": "bilder/05_geier_2.png",        "von": [0.55, 0.45, 1.00], "nach": [0.55, 0.40, 1.25]},
+    {"ab": "Und an manchen",         "bild": "bilder/06_arme_1.png",         "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.40, 1.35]},
+    {"ab": "Dann kommt",             "bild": "bilder/07_datierung_1.png",    "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.50, 1.30], "helligkeit": 1.2},
+    {"ab": "Die Anlage ist",         "bild": "bilder/08_sterne_1.png",       "von": [0.50, 0.40, 1.25], "nach": [0.50, 0.50, 1.00], "helligkeit": 1.15},
+    {"ab": "Das heißt:",             "bild": "bilder/09_pyramiden_2.png",    "von": [0.50, 0.45, 1.00], "nach": [0.50, 0.35, 1.30]},
+    {"ab": "Älter als Stonehenge.",  "bild": "bilder/10_stonehenge_2.png",   "von": [0.50, 0.45, 1.00], "nach": [0.50, 0.40, 1.30]},
+    {"ab": "Älter als die Schrift.", "bild": "bilder/03_saeulen_1.png",      "von": [0.50, 0.40, 1.30], "nach": [0.50, 0.45, 1.00]},
+    {"ab": "Gebaut von",             "bild": "bilder/11_jaeger_1.png",       "von": [0.50, 0.60, 1.00], "nach": [0.45, 0.65, 1.30], "helligkeit": 1.3},
+    {"ab": "Wie haben sie",          "bild": "bilder/12_steinbruch_1.png",   "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.45, 1.30]},
+    {"ab": "Der deutsche",           "bild": "bilder/13_archaeologe_2.png",  "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.50, 1.25]},
+    {"ab": "Vielleicht haben die",   "bild": "bilder/14_feld_1.png",         "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.30, 1.35]},
+    {"ab": "Und das Unglaubliche:",  "bild": "bilder/15_mehr_2.png",         "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.60, 1.30]},
+    {"ab": "Was glaubst",            "bild": "bilder/16_fackel_1.png",       "von": [0.50, 0.50, 1.00], "nach": [0.55, 0.45, 1.30], "helligkeit": 1.15}
+  ]
+}
