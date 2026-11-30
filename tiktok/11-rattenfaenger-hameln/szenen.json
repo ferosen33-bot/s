@@ -1,0 +1,24 @@
+{
+  "skript": "skript.md", "audio": "audio/take2.mp3", "woerter": "audio/take2_words.json",
+  "hook": "1284 verschwanden 130 Kinder – und es ist kein Märchen",
+  "akte": "11",
+  "ausgabe": "rattenfaenger_tiktok.mp4",
+  "szenen": [
+    {"ab": "Hameln,",          "bild": "bilder/01_pfeifer_2.png",      "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.25]},
+    {"ab": "Und 130",          "bild": "bilder/02_kinder_2.png",       "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.45, 1.30]},
+    {"ab": "Du kennst",        "bild": "bilder/03_maerchen_3.png",     "von": [0.50, 0.50, 1.25], "nach": [0.50, 0.50, 1.00]},
+    {"ab": "In einer alten",   "bild": "bilder/04_handschrift_2.png",  "von": [0.50, 0.55, 1.00], "nach": [0.45, 0.60, 1.25]},
+    {"ab": "Die Kirche",       "bild": "bilder/05_glasfenster_2.png",  "von": [0.50, 0.45, 1.00], "nach": [0.50, 0.35, 1.30]},
+    {"ab": "Und die Stadt",    "bild": "bilder/06_chronik_3.png",      "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.50, 1.25]},
+    {"ab": "Und die Ratten?",  "bild": "bilder/07_ratten_2.png",       "von": [0.50, 0.60, 1.25], "nach": [0.50, 0.55, 1.00]},
+    {"ab": "Was also",         "bild": "bilder/01_pfeifer_4.png",      "von": [0.50, 0.45, 1.00], "nach": [0.55, 0.40, 1.30]},
+    {"ab": "Eine Seuche?",     "bild": "bilder/08_seuche_2.png",       "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.55, 1.25]},
+    {"ab": "Ein Kreuzzug,",    "bild": "bilder/09_kreuzzug_3.png",     "von": [0.50, 0.50, 1.25], "nach": [0.50, 0.45, 1.00]},
+    {"ab": "Viele Forscher",   "bild": "bilder/10_werber_3.png",       "von": [0.50, 0.45, 1.00], "nach": [0.55, 0.35, 1.25]},
+    {"ab": "Und tatsächlich:", "bild": "bilder/12_karte_2.png",        "von": [0.50, 0.50, 1.00], "nach": [0.60, 0.45, 1.30]},
+    {"ab": "Waren die",        "bild": "bilder/11_osten_2.png",        "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.55, 1.25]},
+    {"ab": "Bis heute",        "bild": "bilder/13_gasse_2.png",        "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.50, 1.30]},
+    {"ab": "Durch sie",        "bild": "bilder/14_tor_2.png",          "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.30]},
+    {"ab": "Was glaubst",      "bild": "bilder/15_pfeife_3.png",       "von": [0.50, 0.60, 1.00], "nach": [0.45, 0.65, 1.30]}
+  ]
+}

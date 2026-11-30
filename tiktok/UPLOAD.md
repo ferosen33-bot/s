@@ -26,6 +26,8 @@ Alles, was du zum Posten brauchst: Reihenfolge, Datei, Caption zum Kopieren und 
 | 8 | Do 26.11. | Akte 08 – Voynich-Manuskript |
 | 9 | Mo 30.11. | Akte 09 – Wow!-Signal |
 | 10 | Di 01.12. | Akte 10 – Antikythera-Mechanismus |
+| 11 | Mi 02.12. | Akte 11 – Rattenfänger von Hameln |
+| 12 | Do 03.12. | Akte 12 – Hinterkaifeck |
 
 Ab Akte 04 entspricht die Aktennummer im Video der Posting-Reihenfolge. Die ersten beiden Posts tragen Akte 02 und 01 (so sind sie online). Die Ordnernamen haben eine andere Nummerierung, das ist egal.
 
@@ -149,6 +151,30 @@ Taucher finden 1900 ein antikes Wrack – darin ein grüner Klumpen voller Zahnr
 Anpinnen:
 ```
 Was glaubst du: Wie viel Wissen der Antike ist für immer verloren? ⚙️
+```
+
+### Tag 11 – Rattenfänger von Hameln
+Datei: `11-rattenfaenger-hameln/rattenfaenger_tiktok.mp4` · Story: `11-rattenfaenger-hameln/story/akte11_story.mp4`
+```
+Hameln, 1284: 130 Kinder folgen einem fremden Pfeifer und kehren nie zurück. Die Ratten wurden erst Jahrhunderte später erfunden. 🎶 Was ist wirklich passiert? 👇
+
+#rattenfänger #hameln #mittelalter #mystery #ungelöst #geschichte #deutschland #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+Auswanderer, Seuche oder etwas Dunkleres? 🎶 Was glaubst du, wohin sind die Kinder gegangen?
+```
+
+### Tag 12 – Hinterkaifeck
+Datei: `12-hinterkaifeck/hinterkaifeck_tiktok.mp4` · Story: `12-hinterkaifeck/story/akte12_story.mp4`
+```
+Oberbayern, 1922: Spuren im Schnee führen zum Hof, keine zurück. Nach der Tat bleibt der Täter tagelang dort. Der Fall Hinterkaifeck ist bis heute ungelöst. 🏚️ Wer war es? 👇
+
+#hinterkaifeck #truecrime #bayern #mystery #ungelöst #coldcase #geschichte #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+Ein Fremder aus dem Wald oder jemand, den sie kannten? 🏚️ Was ist deine Theorie?
 ```
 
 ---
