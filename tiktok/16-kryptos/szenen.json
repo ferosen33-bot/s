@@ -11,7 +11,7 @@
     {"ab": "Erschaffen vom",          "bild": "bilder/04_kuenstler_2.png",   "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.55, 1.30], "helligkeit": 1.2},
     {"ab": "Die Botschaft hat",       "bild": "bilder/05_analyst_3.png",     "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.60, 1.30], "helligkeit": 1.2},
     {"ab": "Mit Bleistift",           "bild": "bilder/06_computer_2.png",    "von": [0.50, 0.40, 1.00], "nach": [0.50, 0.35, 1.30]},
-    {"ab": "Doch der vierte",         "bild": "bilder/07_vierter_3.png",     "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.65, 1.30], "helligkeit": 1.3},
+    {"ab": "Doch der vierte",         "bild": "bilder/02_skulptur_4.png",     "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.55, 1.40]},
     {"ab": "Tausenden",               "bild": "bilder/08_codeknacker_3.png", "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.40, 1.30], "helligkeit": 1.2},
     {"ab": "Sanborn gibt",            "bild": "bilder/09_berlin_3.png",      "von": [0.50, 0.40, 1.00], "nach": [0.40, 0.45, 1.30]},
     {"ab": "Dann: NORTHEAST.",        "bild": "bilder/10_kompass_3.png",     "von": [0.50, 0.55, 1.00], "nach": [0.45, 0.60, 1.35]},
