@@ -24,6 +24,8 @@ Alles, was du zum Posten brauchst: Reihenfolge, Datei, Caption zum Kopieren und 
 | 6 | Di 24.11. | Akte 06 – Roanoke |
 | 7 | Mi 25.11. | Akte 07 – Bernsteinzimmer |
 | 8 | Do 26.11. | Akte 08 – Voynich-Manuskript |
+| 9 | Mo 30.11. | Akte 09 – Wow!-Signal |
+| 10 | Di 01.12. | Akte 10 – Antikythera-Mechanismus |
 
 Ab Akte 04 entspricht die Aktennummer im Video der Posting-Reihenfolge. Die ersten beiden Posts tragen Akte 02 und 01 (so sind sie online). Die Ordnernamen haben eine andere Nummerierung, das ist egal.
 
@@ -123,6 +125,30 @@ Unbekannte Schrift, Pflanzen, die es nicht gibt, und über 600 Jahre alt: Das Vo
 Anpinnen:
 ```
 Geheimsprache oder genialer Schwindel? 📜 Die Seiten sind online bei der Yale-Bibliothek, schau selbst!
+```
+
+### Tag 9 – Wow!-Signal
+Datei: `09-wow-signal/wow_signal_tiktok.mp4` · Story: `09-wow-signal/story/akte09_story.mp4`
+```
+1977 fängt ein Radioteleskop 72 Sekunden lang ein Signal aus dem All auf. Ein Astronom schreibt nur „Wow!“ daneben. Es kam nie wieder. 📡 Was war das? 👇
+
+#wowsignal #weltall #aliens #mystery #ungelöst #astronomie #seti #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+Naturphänomen oder doch eine Nachricht? 📡 Was glaubst du?
+```
+
+### Tag 10 – Antikythera-Mechanismus
+Datei: `10-antikythera/antikythera_tiktok.mp4` · Story: `10-antikythera/story/akte10_story.mp4`
+```
+Taucher finden 1900 ein antikes Wrack – darin ein grüner Klumpen voller Zahnräder. Eine Maschine, die den Himmel berechnet. Über 2000 Jahre alt. ⚙️ Wer hat sie gebaut? 👇
+
+#antikythera #antike #griechenland #mystery #ungelöst #geschichte #archäologie #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+Was glaubst du: Wie viel Wissen der Antike ist für immer verloren? ⚙️
 ```
 
 ---

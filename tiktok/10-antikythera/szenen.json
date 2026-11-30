@@ -1,0 +1,25 @@
+{
+  "skript": "skript.md", "audio": "audio/take2.mp3", "woerter": "audio/take2_words.json",
+  "hook": "Ein Computer – 2000 Jahre alt, gefunden auf dem Meeresgrund",
+  "akte": "10",
+  "ausgabe": "antikythera_tiktok.mp4",
+  "szenen": [
+    {"ab": "1900.",                  "bild": "bilder/01_taucher_3.png",     "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.55, 1.25]},
+    {"ab": "Und am",                 "bild": "bilder/02_wrack_2.png",       "von": [0.50, 0.40, 1.25], "nach": [0.50, 0.55, 1.00]},
+    {"ab": "Bronzestatuen.",         "bild": "bilder/03_schatz_2.png",      "von": [0.50, 0.45, 1.00], "nach": [0.45, 0.50, 1.25]},
+    {"ab": "Doch das wichtigste",    "bild": "bilder/04_klumpen_2.png",     "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.70, 1.40]},
+    {"ab": "Dann bricht",            "bild": "bilder/05_bruch_2.png",       "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.45, 1.30]},
+    {"ab": "Nicht eins.",            "bild": "bilder/06_zahnraeder_3.png",  "von": [0.50, 0.50, 1.30], "nach": [0.50, 0.50, 1.00]},
+    {"ab": "Das Problem:",           "bild": "bilder/06_zahnraeder_2.png",  "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.30]},
+    {"ab": "Jahrzehntelang",         "bild": "bilder/07_forscher_4.png",    "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.55, 1.25]},
+    {"ab": "Erst mit",               "bild": "bilder/08_scan_2.png",        "von": [0.50, 0.50, 1.25], "nach": [0.55, 0.45, 1.00]},
+    {"ab": "Eine Maschine,",         "bild": "bilder/09_maschine_1.png",    "von": [0.50, 0.45, 1.00], "nach": [0.45, 0.40, 1.30]},
+    {"ab": "Sie zeigt,",             "bild": "bilder/10_himmel_1.png",      "von": [0.50, 0.45, 1.00], "nach": [0.55, 0.35, 1.25]},
+    {"ab": "Sie sagt",               "bild": "bilder/11_finsternis_1.png",  "von": [0.50, 0.40, 1.00], "nach": [0.50, 0.30, 1.25]},
+    {"ab": "Und den Termin",         "bild": "bilder/12_olympia_1.png",     "von": [0.50, 0.50, 1.25], "nach": [0.50, 0.55, 1.00]},
+    {"ab": "Man nennt",              "bild": "bilder/13_computer_1.png",    "von": [0.50, 0.60, 1.00], "nach": [0.50, 0.40, 1.25]},
+    {"ab": "Und das Unheimliche:",   "bild": "bilder/14_vergessen_1.png",   "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.65, 1.30]},
+    {"ab": "Wer hat diese",          "bild": "bilder/15_werkstatt_1.png",   "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.55, 1.25]},
+    {"ab": "Heute liegen",           "bild": "bilder/16_museum_2.png",      "von": [0.50, 0.50, 1.00], "nach": [0.55, 0.55, 1.25]}
+  ]
+}

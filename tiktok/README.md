@@ -13,7 +13,7 @@ Sprache Deutsch · Ziel: Creator Rewards (Videos über 1 Minute) · 1 Video pro 
 | 6 | Voynich-Manuskript | fertig: `06-voynich-manuskript/voynich_manuskript_tiktok.mp4` |
 | 7 | Tunguska 1908 | fertig: `07-tunguska/tunguska_tiktok.mp4` |
 | 8 | Roanoke | fertig: `08-roanoke/roanoke_tiktok.mp4` |
-| 9 | Wow!-Signal | Skript + Stimme fertig, Bilder fehlen (ElevenLabs-Credits aufgebraucht) |
+| 9 | Wow!-Signal | fertig: `09-wow-signal/wow_signal_tiktok.mp4` |
 | 10 | Antikythera-Mechanismus | Skript + Stimme fertig, Bilder fehlen (ElevenLabs-Credits aufgebraucht) |
 | 11 | Rattenfänger von Hameln | Skript fertig |
 | 12 | Hinterkaifeck | Skript fertig |

@@ -1,0 +1,25 @@
+{
+  "skript": "skript.md", "audio": "audio/take2.mp3", "woerter": "audio/take2_words.json",
+  "hook": "1977 empfingen wir ein Signal aus dem All – es kam nie wieder",
+  "akte": "09",
+  "ausgabe": "wow_signal_tiktok.mp4",
+  "szenen": [
+    {"ab": "15.",               "bild": "bilder/01_teleskop_1.png",     "von": [0.50, 0.45, 1.00], "nach": [0.55, 0.40, 1.25]},
+    {"ab": "Und plötzlich",     "bild": "bilder/14_lauschen_4.png",     "von": [0.50, 0.55, 1.00], "nach": [0.55, 0.50, 1.30]},
+    {"ab": "Ein Signal.",       "bild": "bilder/02_signal_3.png",       "von": [0.50, 0.50, 1.25], "nach": [0.45, 0.55, 1.00]},
+    {"ab": "Aus der",           "bild": "bilder/15_schuetze_1.png",     "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.55, 1.25]},
+    {"ab": "Tage später",       "bild": "bilder/04_astronom_1.png",     "von": [0.50, 0.45, 1.00], "nach": [0.50, 0.40, 1.25]},
+    {"ab": "Zahlen und",        "bild": "bilder/03_ausdruck_1.png",     "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.60, 1.25]},
+    {"ab": "Dann bleibt",       "bild": "bilder/05_wow_1.png",          "ruhig": true, "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.50, 1.20]},
+    {"ab": "Er kreist",         "bild": "bilder/05_wow_2.png",          "ruhig": true, "von": [0.50, 0.50, 1.00], "nach": [0.55, 0.48, 1.15]},
+    {"ab": "Das Signal liegt",  "bild": "bilder/06_wasserstoff_2.png",  "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.50, 1.30]},
+    {"ab": "Genau dort,",       "bild": "bilder/07_fremde_welt_1.png",  "von": [0.50, 0.45, 1.25], "nach": [0.50, 0.50, 1.00]},
+    {"ab": "Kein Satellit.",    "bild": "bilder/08_kontrollraum_1.png", "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.55, 1.25]},
+    {"ab": "Also richten",      "bild": "bilder/09_suche_1.png",        "von": [0.50, 0.40, 1.00], "nach": [0.50, 0.40, 1.25]},
+    {"ab": "Das Signal kommt",  "bild": "bilder/10_stille_1.png",       "von": [0.50, 0.55, 1.25], "nach": [0.50, 0.55, 1.00]},
+    {"ab": "Das Teleskop gibt", "bild": "bilder/11_golfplatz_1.png",    "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.60, 1.25]},
+    {"ab": "2024 präsentieren", "bild": "bilder/12_magnetar_1.png",     "von": [0.55, 0.35, 1.00], "nach": [0.55, 0.40, 1.30]},
+    {"ab": "Und so bleibt",     "bild": "bilder/13_frage_3.png",        "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.35, 1.25]},
+    {"ab": "Was glaubst",       "bild": "bilder/15_schuetze_4.png",     "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.30]}
+  ]
+}
