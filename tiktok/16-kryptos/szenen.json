@@ -1,0 +1,26 @@
+{
+  "skript": "skript.md", "audio": "audio/take2.mp3", "woerter": "audio/take2_words.json",
+  "hook": "Dieser Code steht vor der CIA – und keiner knackt ihn",
+  "akte": "16",
+  "ausgabe": "kryptos_tiktok.mp4",
+  "szenen": [
+    {"ab": "Vor der Zentrale",        "bild": "bilder/01_zentrale_2.png",    "von": [0.50, 0.40, 1.00], "nach": [0.50, 0.30, 1.30], "helligkeit": 1.2},
+    {"ab": "Eine geschwungene",       "bild": "bilder/02_skulptur_3.png",    "von": [0.50, 0.50, 1.00], "nach": [0.55, 0.45, 1.25]},
+    {"ab": "Darin:",                  "bild": "bilder/03_buchstaben_1.png",  "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.50, 1.35]},
+    {"ab": "Sie heißt",               "bild": "bilder/02_skulptur_1.png",    "von": [0.50, 0.50, 1.25], "nach": [0.50, 0.50, 1.00]},
+    {"ab": "Erschaffen vom",          "bild": "bilder/04_kuenstler_2.png",   "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.55, 1.30], "helligkeit": 1.2},
+    {"ab": "Die Botschaft hat",       "bild": "bilder/05_analyst_3.png",     "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.60, 1.30], "helligkeit": 1.2},
+    {"ab": "Mit Bleistift",           "bild": "bilder/06_computer_2.png",    "von": [0.50, 0.40, 1.00], "nach": [0.50, 0.35, 1.30]},
+    {"ab": "Doch der vierte",         "bild": "bilder/07_vierter_3.png",     "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.65, 1.30], "helligkeit": 1.3},
+    {"ab": "Tausenden",               "bild": "bilder/08_codeknacker_3.png", "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.40, 1.30], "helligkeit": 1.2},
+    {"ab": "Sanborn gibt",            "bild": "bilder/09_berlin_3.png",      "von": [0.50, 0.40, 1.00], "nach": [0.40, 0.45, 1.30]},
+    {"ab": "Dann: NORTHEAST.",        "bild": "bilder/10_kompass_3.png",     "von": [0.50, 0.55, 1.00], "nach": [0.45, 0.60, 1.35]},
+    {"ab": "Dann, 2025,",             "bild": "bilder/11_auktion_3.png",     "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.40, 1.30]},
+    {"ab": "Kurz vorher",             "bild": "bilder/12_archiv_2.png",      "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.40, 1.30], "helligkeit": 1.35},
+    {"ab": "finden sie",              "bild": "bilder/13_dokument_2.png",    "von": [0.50, 0.50, 1.00], "nach": [0.55, 0.45, 1.35]},
+    {"ab": "Doch sie veröffentlichen", "bild": "bilder/14_gesperrt_2.png",   "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.55, 1.35], "helligkeit": 1.3},
+    {"ab": "Die Lösung wird",         "bild": "bilder/15_hammer_2.png",      "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.30]},
+    {"ab": "Und so steht",            "bild": "bilder/16_nacht_3.png",       "von": [0.50, 0.50, 1.25], "nach": [0.50, 0.50, 1.00]},
+    {"ab": "Was glaubst",             "bild": "bilder/16_nacht_1.png",       "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.50, 1.30]}
+  ]
+}

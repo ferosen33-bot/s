@@ -30,6 +30,7 @@ Alles, was du zum Posten brauchst: Reihenfolge, Datei, Caption zum Kopieren und 
 | 12 | Do 03.12. | Akte 12 – Hinterkaifeck |
 | 13 | Fr 04.12. | Akte 13 – Phantom von Heilbronn |
 | 14 | Sa 05.12. | Akte 14 – Flannan Isles |
+| 15 | So 06.12. | Akte 15 – Somerton-Mann |
 
 Ab Akte 04 entspricht die Aktennummer im Video der Posting-Reihenfolge. Die ersten beiden Posts tragen Akte 02 und 01 (so sind sie online). Die Ordnernamen haben eine andere Nummerierung, das ist egal.
 
@@ -201,6 +202,18 @@ Schottland, 1900: Auf einer einsamen Insel geht das Licht aus. Als Hilfe kommt, 
 Anpinnen:
 ```
 Eine Riesenwelle oder etwas anderes? Warum lief einer ohne Jacke hinaus? 🌊 Deine Theorie?
+```
+
+### Tag 15 – Somerton-Mann
+Datei: `15-somerton-mann/somerton_tiktok.mp4` · Story: `15-somerton-mann/story/akte15_story.mp4`
+```
+Australien, 1948: Ein Toter ohne Namen, alle Etiketten herausgeschnitten. In einer geheimen Tasche: ein Zettel mit „Tamam Shud“. Dazu ein Code, den bis heute niemand knackt. 🕵️ Wer war er? 👇
+
+#somertonmann #tamamshud #truecrime #mystery #ungelöst #code #australien #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+Spion, Liebesdrama oder etwas ganz anderes? 🕵️ Und was bedeutet der Code? Schreib deine Theorie!
 ```
 
 ---

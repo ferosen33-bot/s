@@ -17,7 +17,7 @@ Sprache Deutsch · Ziel: Creator Rewards (Videos über 1 Minute) · 1 Video pro 
 | 10 | Antikythera-Mechanismus | fertig: `10-antikythera/antikythera_tiktok.mp4` |
 | 11 | Rattenfänger von Hameln | fertig |
 | 12 | Hinterkaifeck | Skript fertig |
-| 13 | Phantom von Heilbronn | Skript fertig |
+| 13 | Phantom von Heilbronn | fertig |
 | 14 | Flannan Isles | Skript fertig |
 | 15 | Somerton-Mann | Skript fertig |
 | 16 | Kryptos | Skript fertig |

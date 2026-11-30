@@ -1,0 +1,26 @@
+{
+  "skript": "skript.md", "audio": "audio/take2.mp3", "woerter": "audio/take2_words.json",
+  "hook": "Ein Toter am Strand – in seiner Tasche ein geheimer Zettel",
+  "akte": "15",
+  "ausgabe": "somerton_tiktok.mp4",
+  "szenen": [
+    {"ab": "1. Dezember",           "bild": "bilder/01_strand_2.png",     "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.55, 1.35]},
+    {"ab": "Gut gekleidet.",        "bild": "bilder/02_schuhe_2.png",     "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.60, 1.25]},
+    {"ab": "Er ist tot.",           "bild": "bilder/01_strand_4.png",     "von": [0.60, 0.55, 1.35], "nach": [0.60, 0.55, 1.00]},
+    {"ab": "Kein Ausweis.",         "bild": "bilder/03_etiketten_2.png",  "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.50, 1.35]},
+    {"ab": "Die Obduktion",         "bild": "bilder/04_obduktion_2.png",  "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.55, 1.25]},
+    {"ab": "Vielleicht Gift.",      "bild": "bilder/05_gift_2.png",       "von": [0.50, 0.55, 1.00], "nach": [0.45, 0.55, 1.35]},
+    {"ab": "Monate später",         "bild": "bilder/06_tasche_2.png",     "von": [0.50, 0.50, 1.00], "nach": [0.55, 0.40, 1.35]},
+    {"ab": "Zwei Wörter.",          "bild": "bilder/07_zettel_2.png",     "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.53, 1.20], "ruhig": true},
+    {"ab": "Die Wörter stammen",    "bild": "bilder/08_buch_2.png",       "von": [0.50, 0.55, 1.00], "nach": [0.40, 0.65, 1.30], "helligkeit": 1.45},
+    {"ab": "Auf dem Buchrücken",    "bild": "bilder/09_code_3.png",       "von": [0.50, 0.40, 1.00], "nach": [0.50, 0.35, 1.35]},
+    {"ab": "Und eine Telefonnummer.", "bild": "bilder/10_telefon_2.png",  "von": [0.50, 0.50, 1.00], "nach": [0.60, 0.45, 1.30], "helligkeit": 1.35},
+    {"ab": "Sie gehört",            "bild": "bilder/11_haus_3.png",       "von": [0.50, 0.50, 1.00], "nach": [0.60, 0.45, 1.35], "helligkeit": 1.35},
+    {"ab": "Doch als sie",          "bild": "bilder/12_maske_2.png",      "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.45, 1.35]},
+    {"ab": "73 Jahre",              "bild": "bilder/13_grab_2.png",       "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.25]},
+    {"ab": "Mit einer DNA-Analyse", "bild": "bilder/14_dna_2.png",        "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.45, 1.30]},
+    {"ab": "Carl Webb,",            "bild": "bilder/15_ingenieur_2.png",  "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.55, 1.25], "helligkeit": 1.2},
+    {"ab": "Aber warum",            "bild": "bilder/12_maske_4.png",      "von": [0.50, 0.40, 1.30], "nach": [0.50, 0.40, 1.00], "helligkeit": 1.15},
+    {"ab": "Was glaubst",           "bild": "bilder/16_nacht_1.png",      "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.70, 1.30]}
+  ]
+}
