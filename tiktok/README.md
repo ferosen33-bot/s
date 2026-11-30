@@ -14,7 +14,7 @@ Sprache Deutsch · Ziel: Creator Rewards (Videos über 1 Minute) · 1 Video pro 
 | 7 | Tunguska 1908 | fertig: `07-tunguska/tunguska_tiktok.mp4` |
 | 8 | Roanoke | fertig: `08-roanoke/roanoke_tiktok.mp4` |
 | 9 | Wow!-Signal | fertig: `09-wow-signal/wow_signal_tiktok.mp4` |
-| 10 | Antikythera-Mechanismus | Skript + Stimme fertig, Bilder fehlen (ElevenLabs-Credits aufgebraucht) |
+| 10 | Antikythera-Mechanismus | fertig: `10-antikythera/antikythera_tiktok.mp4` |
 | 11 | Rattenfänger von Hameln | Skript fertig |
 | 12 | Hinterkaifeck | Skript fertig |
 | 13 | Phantom von Heilbronn | Skript fertig |
