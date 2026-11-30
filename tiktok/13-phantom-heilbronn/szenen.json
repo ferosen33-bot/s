@@ -1,0 +1,29 @@
+{
+  "skript": "skript.md", "audio": "audio/take1.mp3", "woerter": "audio/take1_words.json",
+  "hook": "Die Polizei jagte 15 Jahre lang eine Frau, die es nie gab",
+  "akte": "13",
+  "ausgabe": "phantom_tiktok.mp4",
+  "szenen": [
+    {"ab": "Über 15 Jahre",         "bild": "bilder/04_phantom_2.png",        "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.55, 1.30]},
+    {"ab": "Ihre DNA",              "bild": "bilder/01_tatort_1.png",         "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.25]},
+    {"ab": "In Deutschland,",       "bild": "bilder/03_karte_3.png",          "von": [0.50, 0.35, 1.00], "nach": [0.50, 0.30, 1.35]},
+    {"ab": "Aber niemand",          "bild": "bilder/04_phantom_4.png",        "von": [0.55, 0.55, 1.25], "nach": [0.55, 0.55, 1.00]},
+    {"ab": "Ihre Spur",             "bild": "bilder/05_einbruch_3.png",       "von": [0.50, 0.50, 1.00], "nach": [0.50, 0.45, 1.30], "helligkeit": 1.5},
+    {"ab": "2007 wird",             "bild": "bilder/06_heilbronn_2.png",      "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.45, 1.25]},
+    {"ab": "Am Tatort:",            "bild": "bilder/02_dna_2.png",            "von": [0.50, 0.50, 1.00], "nach": [0.55, 0.40, 1.30]},
+    {"ab": "Die Presse",            "bild": "bilder/07_presse_1.png",         "von": [0.50, 0.45, 1.00], "nach": [0.50, 0.45, 1.25]},
+    {"ab": "Die Ermittler sind",    "bild": "bilder/08_ermittler_1.png",      "von": [0.50, 0.55, 1.00], "nach": [0.40, 0.55, 1.30]},
+    {"ab": "Eine Sonderkommission", "bild": "bilder/09_soko_2.png",           "von": [0.50, 0.40, 1.00], "nach": [0.50, 0.30, 1.25], "helligkeit": 1.2},
+    {"ab": "Die Belohnung",         "bild": "bilder/10_belohnung_3.png",      "von": [0.50, 0.55, 1.00], "nach": [0.40, 0.55, 1.30]},
+    {"ab": "Dann, 2009,",           "bild": "bilder/01_tatort_3.png",         "von": [0.50, 0.50, 1.25], "nach": [0.50, 0.50, 1.00]},
+    {"ab": "Die Ermittler prüfen",  "bild": "bilder/11_fingerabdruck_2.png",  "von": [0.50, 0.50, 1.00], "nach": [0.45, 0.55, 1.35]},
+    {"ab": "Und finden",            "bild": "bilder/12_schock_2.png",         "von": [0.50, 0.45, 1.00], "nach": [0.40, 0.35, 1.35]},
+    {"ab": "Eine Frau in",          "bild": "bilder/04_phantom_1.png",        "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.55, 1.30]},
+    {"ab": "Und dann wird",         "bild": "bilder/02_dna_4.png",            "von": [0.50, 0.50, 1.25], "nach": [0.50, 0.50, 1.00]},
+    {"ab": "Die DNA stammte",       "bild": "bilder/13_wattestaebchen_2.png", "von": [0.50, 0.55, 1.00], "nach": [0.45, 0.55, 1.35]},
+    {"ab": "Vermutlich hatte",      "bild": "bilder/14_fabrik_1.png",         "von": [0.50, 0.50, 1.00], "nach": [0.40, 0.50, 1.25]},
+    {"ab": "Die Polizei hatte",     "bild": "bilder/09_soko_4.png",           "von": [0.50, 0.50, 1.25], "nach": [0.50, 0.45, 1.00], "helligkeit": 1.25},
+    {"ab": "Und der Mord",          "bild": "bilder/15_gedenken_1.png",       "von": [0.50, 0.60, 1.00], "nach": [0.45, 0.60, 1.25]},
+    {"ab": "Was glaubst",           "bild": "bilder/16_beweis_2.png",         "von": [0.50, 0.55, 1.00], "nach": [0.50, 0.60, 1.40], "helligkeit": 1.25}
+  ]
+}

@@ -28,6 +28,8 @@ Alles, was du zum Posten brauchst: Reihenfolge, Datei, Caption zum Kopieren und 
 | 10 | Di 01.12. | Akte 10 – Antikythera-Mechanismus |
 | 11 | Mi 02.12. | Akte 11 – Rattenfänger von Hameln |
 | 12 | Do 03.12. | Akte 12 – Hinterkaifeck |
+| 13 | Fr 04.12. | Akte 13 – Phantom von Heilbronn |
+| 14 | Sa 05.12. | Akte 14 – Flannan Isles |
 
 Ab Akte 04 entspricht die Aktennummer im Video der Posting-Reihenfolge. Die ersten beiden Posts tragen Akte 02 und 01 (so sind sie online). Die Ordnernamen haben eine andere Nummerierung, das ist egal.
 
@@ -175,6 +177,30 @@ Oberbayern, 1922: Spuren im Schnee führen zum Hof, keine zurück. Nach der Tat 
 Anpinnen:
 ```
 Ein Fremder aus dem Wald oder jemand, den sie kannten? 🏚️ Was ist deine Theorie?
+```
+
+### Tag 13 – Phantom von Heilbronn
+Datei: `13-phantom-heilbronn/phantom_tiktok.mp4` · Story: `13-phantom-heilbronn/story/akte13_story.mp4`
+```
+Ihre DNA fand man an Dutzenden Tatorten in drei Ländern. 15 Jahre lang suchte die Polizei das „Phantom von Heilbronn“. Die Wahrheit war viel absurder. 🧬 Wie konnte das passieren? 👇
+
+#phantomvonheilbronn #truecrime #polizei #dna #mystery #kriminalfall #deutschland #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+15 Jahre, 300.000 Euro Belohnung – wegen Wattestäbchen. 🧬 Hättest du das geglaubt?
+```
+
+### Tag 14 – Flannan Isles
+Datei: `14-flannan-isles/flannan_tiktok.mp4` · Story: `14-flannan-isles/story/akte14_story.mp4`
+```
+Schottland, 1900: Auf einer einsamen Insel geht das Licht aus. Als Hilfe kommt, sind die drei Leuchtturmwärter verschwunden. Die Uhr steht still, eine Jacke hängt noch am Haken. 🌊 Was ist passiert? 👇
+
+#flannanisles #leuchtturm #schottland #mystery #ungelöst #verschwunden #geschichte #wusstestdu #verborgeneakten
+```
+Anpinnen:
+```
+Eine Riesenwelle oder etwas anderes? Warum lief einer ohne Jacke hinaus? 🌊 Deine Theorie?
 ```
 
 ---

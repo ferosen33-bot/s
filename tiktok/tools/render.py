@@ -20,7 +20,8 @@ szenen.json:
 }
 cx/cy = Bildmittelpunkt des Ausschnitts (0..1), zoom = 1 heißt größter
 Ausschnitt, der ins Bild passt (9:16 bei Hochformat-Bildern, sonst 4:5); größer = näher heran.
-Optional pro Szene: "helligkeit": 0.7 dunkelt sehr helle Bilder ab.
+Optional pro Szene: "helligkeit": 0.7 dunkelt sehr helle Bilder ab, Werte über 1
+(z. B. 1.6) hellen sehr dunkle Nachtbilder per Gamma auf.
 
 Schnitt: Jede Szene wird in Einstellungen von höchstens ~3 s zerlegt (harte
 Schnitte mit wechselndem Bildausschnitt). Bildwechsel bekommen einen kurzen
@@ -68,7 +69,10 @@ class Scene:
     def __init__(self, sc, start, end):
         self.start, self.end = start, end
         img = Image.open(hd_pfad(sc['bild'])).convert('RGB')
-        if sc.get('helligkeit', 1.0) != 1.0:   # z. B. 0.7 für sehr helle Zeichnungen
+        if sc.get('helligkeit', 1.0) > 1.0:    # z. B. 1.6 hellt sehr dunkle Nachtbilder per Gamma auf
+            g = 1 / sc['helligkeit']
+            img = img.point([round(255 * (v / 255) ** g) for v in range(256)] * 3)
+        elif sc.get('helligkeit', 1.0) != 1.0:   # z. B. 0.7 für sehr helle Zeichnungen
             img = ImageEnhance.Brightness(img).enhance(sc['helligkeit'])
             img = ImageEnhance.Color(img).enhance(0.6)
         self.img = img
