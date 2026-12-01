@@ -20,7 +20,7 @@ Sprache Deutsch · Ziel: Creator Rewards (Videos über 1 Minute) · 1 Video pro 
 | 13 | Phantom von Heilbronn | fertig |
 | 14 | Flannan Isles | fertig |
 | 15 | Somerton-Mann | fertig |
-| 16 | Kryptos | Skript fertig |
+| 16 | Kryptos | fertig |
 | 17 | Göbekli Tepe | fertig |
 | 18 | Himmelsscheibe von Nebra | Skript fertig |
 
